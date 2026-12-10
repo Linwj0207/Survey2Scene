@@ -1,0 +1,6 @@
+interface:
+  display_name: "Survey2Scene"
+  short_description: "Reconstruct and verify real sites in interactive 3D"
+  default_prompt: "Use $survey2scene to reconstruct the existing site from my survey and photos, then report what still needs field verification."
+  icon_small: "./assets/survey2scene.png"
+  icon_large: "./assets/survey2scene.png"

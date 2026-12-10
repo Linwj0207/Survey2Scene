@@ -1,0 +1,9 @@
+id,role,ref_e,ref_n,ref_h,model_e,model_n,model_h
+F1,control,0,0,0,0,0,0
+F2,control,84,0,0,84,0,0
+F3,control,84,56,0,84,56,0
+F4,control,0,56,0,0,56,0
+Gate,check,8,6,0,8.06,6.08,0.04
+Roof,check,60,44,10,60.18,43.76,9.93
+Wing,check,74,26,6,73.88,26.16,6.01
+Path,check,46,8,,46.00,7.90,
